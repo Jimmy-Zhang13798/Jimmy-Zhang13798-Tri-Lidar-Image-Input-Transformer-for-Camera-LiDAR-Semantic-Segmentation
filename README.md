@@ -180,19 +180,3 @@ Set checkpoint path in:
 - Current visual demo scripts (`visual_run_my_up.py`, `visual_run_down.py`) may still contain old path assumptions in some branches.
 - Core train/test dataloader path resolution is tri-lidar compatible.
 
-## Citation
-
-If you use this code in your research, please cite:
-
-```bibtex
-@article{tri_lidar_image_input_transformer_2026,
-  title   = {Tri-Lidar Image Input Transformer for Camera-LiDAR Semantic Segmentation},
-  author  = {Anonymous},
-  journal = {Under Review},
-  year    = {2026}
-}
-```
-
-## License
-
-Please follow your project/repository license policy.
